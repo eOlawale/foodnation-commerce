@@ -1,0 +1,7 @@
+{
+  "name": "foodnation",
+  "description": "A frontend eCommerce marketplace and CRM for 'foodnation'. It includes a dashboard for analytics, customer and vendor management, a virtual chatbot powered by Gemini, location mapping, and marketing tools.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
